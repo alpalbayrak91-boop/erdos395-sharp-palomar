@@ -52,7 +52,12 @@ sources:
         role: "maintainer of erdosproblems.com"
     id: "https://www.erdosproblems.com/395"
     type: "web page"
-    relationship: "background"
+    relationship: "independently-proves"
+    note: >-
+      This page records that the bound 1/n is best possible. The Lean proof
+      here (an explicit choice of unit vectors and a counting bound with C = 8)
+      was written independently and has not been compared with any published
+      argument.
     license: "unknown"
     author_endorsement: "n/a"
 
